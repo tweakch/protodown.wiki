@@ -48,7 +48,9 @@ This will add a new entry to the solutions section of your `protodown.config` fi
       "core": "https://www.github.com/tweakch/protodown/blob/master/SOLUTIONS.md"
     },
     {
-      "custom": "/path/to/my/solutions.md"
+      "custom": [
+        "/path/to/your/solutions.md"
+      ]
     }
   ],
   "language": "csharp"
